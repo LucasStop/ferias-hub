@@ -1,0 +1,27 @@
+# Férias Hub
+
+Central dos projetos das férias (1/dez/2026 a 28/fev/2027): plano, status e links. Cada projeto vive em uma subpasta com repositório próprio (ignorada por este repo).
+
+Plano completo: [docs/plano.md](docs/plano.md). Cortes de escopo no fim das semanas 4 (28/dez) e 8 (25/jan).
+
+| Projeto | Repo | Trilha | Stack | Próximo marco | Status |
+|---|---|---|---|---|---|
+| DevDeck | [devdeck](https://github.com/LucasStop/devdeck) | Dev | SwiftUI (macOS) | Sem 1: MVP no Mac | base criada |
+| cm | [cm](https://github.com/LucasStop/cm) | Dev | Node/TS CLI | Sem 2: publicado | base criada |
+| pend | [pend](https://github.com/LucasStop/pend) | Dev | Node/TS CLI | Sem 2: publicado | base criada |
+| Hub de Estudos | [hub-estudos](https://github.com/LucasStop/hub-estudos) | Estudo | SwiftUI (iOS) | Sem 3: prazos + widget | base criada |
+| Teleprompter | [teleprompter-meta](https://github.com/LucasStop/teleprompter-meta) | Estudo | Swift | Sem 8: display simulado | repo existente |
+| Rastreador de Preços (app) | [rastreador-precos](https://github.com/LucasStop/rastreador-precos) | Pessoal | SwiftUI | Sem 1: primeiro alerta | base criada |
+| Rastreador de Preços (coletor) | [rastreador-coletor](https://github.com/LucasStop/rastreador-coletor) | Pessoal | Node/TS + Playwright | Sem 1: primeiro alerta | base criada |
+| Gastos e Assinaturas | [gastos](https://github.com/LucasStop/gastos) | Pessoal | SwiftUI | Sem 4: extrato do mês | base criada |
+| Planejador de Viagem | [viagem](https://github.com/LucasStop/viagem) | Pessoal | SwiftUI | Sem 6: roteiro de abril | base criada |
+| Adote um Vira Lata (painel) | [ong-painel](https://github.com/LucasStop/ong-painel) | ONG | Laravel + MySQL | Sem 3: perfis e cadastro | base criada |
+| Adote um Vira Lata (catálogo) | [ong-catalogo](https://github.com/LucasStop/ong-catalogo) | ONG | Next.js | Sem 5: catálogo no ar | base criada |
+| Redesign: Trânsito e gov.br | [redesign-transito](https://github.com/LucasStop/redesign-transito) | Redesign | Next.js | Diagnóstico | base criada |
+| Redesign: Lattes | [redesign-lattes](https://github.com/LucasStop/redesign-lattes) | Redesign | Next.js | Diagnóstico | base criada |
+| Redesign: SFTP e Hospedagem | [redesign-sftp](https://github.com/LucasStop/redesign-sftp) | Redesign | SwiftUI (macOS) | Diagnóstico | base criada |
+
+## Regras
+- Nenhum projeto começa sem a Definição de Pronto no `docs/brief.md` e sem arquitetura e testes aprovados.
+- iOS: testar em aparelho físico antes de fechar tarefa.
+- Atualizar a coluna Status ao fechar cada marco.

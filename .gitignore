@@ -1,0 +1,43 @@
+# Segredos
+.env
+.env.*
+!.env.example
+
+# Lockfiles: versionar nenhum (regra global)
+yarn.lock
+package-lock.json
+
+# Dependências e build
+node_modules/
+dist/
+build/
+.next/
+coverage/
+*.log
+
+# Testes
+playwright-report/
+test-results/
+
+# Sistema e editor
+.DS_Store
+.idea/
+.vscode/
+
+# Override pessoal da CLI de IA
+CLAUDE.local.md
+
+# Projetos das férias: cada um é um repo próprio
+/devdeck/
+/cm/
+/pend/
+/hub-estudos/
+/rastreador-precos/
+/rastreador-coletor/
+/gastos/
+/viagem/
+/ong-painel/
+/ong-catalogo/
+/redesign-transito/
+/redesign-lattes/
+/redesign-sftp/
