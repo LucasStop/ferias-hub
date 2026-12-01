@@ -16,7 +16,7 @@ Fonte única das metas do [plano](plano.md). Cada meta vira uma issue no repo do
 - [x] Spike de 1 dia: fonte confiável para o uso da cota no DevDeck ([devdeck#21](https://github.com/LucasStop/devdeck/issues/21)), 2026-12-01: sem fonte local confiável, saiu do escopo
 - [ ] DevDeck MVP rodando no Mac
 - [ ] Rastreador com primeiro alerta real
-- [ ] Redesign trânsito: diagnóstico com pelo menos 15 problemas e escopo aprovado
+- [x] Redesign trânsito: diagnóstico com pelo menos 15 problemas e escopo aprovado ([redesign-transito#2](https://github.com/LucasStop/redesign-transito/issues/2)), 2026-12-01: 29 problemas, escopo aprovado
 
 ## S2 (8 a 14/dez)
 - [ ] `cm` publicado

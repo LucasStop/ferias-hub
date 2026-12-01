@@ -19,7 +19,7 @@ Plano completo: [docs/plano.md](docs/plano.md). Metas marcadas semana a semana e
 | Planejador de Viagem | [viagem](https://github.com/LucasStop/viagem) | Pessoal | SwiftUI | Sem 6: roteiro de abril | base criada |
 | Adote um Vira Lata (painel) | [ong-painel](https://github.com/LucasStop/ong-painel) | ONG | Laravel + MySQL | Sem 3: perfis e cadastro | base criada |
 | Adote um Vira Lata (catálogo) | [ong-catalogo](https://github.com/LucasStop/ong-catalogo) | ONG | Next.js | Sem 5: catálogo no ar | base criada |
-| Redesign: Trânsito e gov.br | [redesign-transito](https://github.com/LucasStop/redesign-transito) | Redesign | Next.js | Diagnóstico | base criada |
+| Redesign: Trânsito e gov.br | [redesign-transito](https://github.com/LucasStop/redesign-transito) | Redesign | Next.js | Figma e protótipo | diagnóstico feito, escopo aprovado |
 | Redesign: Lattes | [redesign-lattes](https://github.com/LucasStop/redesign-lattes) | Redesign | Next.js | Diagnóstico | base criada |
 | Redesign: SFTP e Hospedagem | [redesign-sftp](https://github.com/LucasStop/redesign-sftp) | Redesign | SwiftUI (macOS) | Diagnóstico | base criada |
 
