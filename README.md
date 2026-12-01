@@ -21,6 +21,15 @@ Plano completo: [docs/plano.md](docs/plano.md). Cortes de escopo no fim das sema
 | Redesign: Lattes | [redesign-lattes](https://github.com/LucasStop/redesign-lattes) | Redesign | Next.js | Diagnóstico | base criada |
 | Redesign: SFTP e Hospedagem | [redesign-sftp](https://github.com/LucasStop/redesign-sftp) | Redesign | SwiftUI (macOS) | Diagnóstico | base criada |
 
+## GitHub Projects
+| Project | Repos |
+|---|---|
+| [#13 Férias Dev+Estudo](https://github.com/users/LucasStop/projects/13) | ferias-hub, devdeck, cm, pend, hub-estudos |
+| [#14 Férias Pessoal](https://github.com/users/LucasStop/projects/14) | rastreador-precos, rastreador-coletor, gastos, viagem |
+| [#15 Férias ONG+Redesigns](https://github.com/users/LucasStop/projects/15) | ong-painel, ong-catalogo, redesign-transito, redesign-lattes, redesign-sftp |
+
+Teleprompter segue no fluxo do repo existente.
+
 ## Regras
 - Nenhum projeto começa sem a Definição de Pronto no `docs/brief.md` e sem arquitetura e testes aprovados.
 - iOS: testar em aparelho físico antes de fechar tarefa.
