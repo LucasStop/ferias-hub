@@ -12,7 +12,7 @@ Fonte única das metas do [plano](plano.md). Cada meta vira uma issue no repo do
 
 ## S1 (1 a 7/dez)
 - [x] Probe das lojas nos IPs do GitHub ([rastreador-coletor#2](https://github.com/LucasStop/rastreador-coletor/issues/2)), 2026-12-01: Kabum ok; Pichau e Terabyte bloqueiam em qualquer IP
-- [ ] Spike: `agy -p` aberto por `Process` do Swift, com stdin em pipe e erro de login tratado
+- [x] Spike: `agy -p` aberto por `Process` do Swift, com stdin em pipe e erro de login tratado ([devdeck#26](https://github.com/LucasStop/devdeck/issues/26)), 2026-12-01: `Pipe` puro basta, sem PTY; sem sessão o `agy` espera o OAuth e o runner devolve erro de login
 - [x] Spike de 1 dia: fonte confiável para o uso da cota no DevDeck ([devdeck#21](https://github.com/LucasStop/devdeck/issues/21)), 2026-12-01: sem fonte local confiável, saiu do escopo
 - [ ] DevDeck MVP rodando no Mac
 - [ ] Rastreador com primeiro alerta real
