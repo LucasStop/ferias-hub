@@ -1,0 +1,65 @@
+# Metas das férias
+
+Fonte única das metas do [plano](plano.md). Cada meta vira uma issue no repo do projeto no início da semana dela. Marcar `[x]` com a data e o link da issue só quando o PR que fecha a issue estiver mergeado com CI verde (iOS: testado no aparelho).
+
+## Goal
+
+**Geral:** até 28/fev/2027, cumprir o "Pronto quando" das 5 trilhas do plano, cortando sem culpa em 28/dez e 25/jan o que não andou, com cada meta marcada aqui.
+
+**Da semana** (colar no `/goal` trocando N):
+
+> Fechar todas as metas da seção "SN" de `docs/metas.md` do hub FÉRIAS. Meta só conta como feita quando a issue do repo está fechada por PR mergeado com CI verde, ARCHITECTURE e TESTING do projeto têm "aprovado em AAAA-MM-DD" antes do primeiro código, iOS foi testado em aparelho físico e o `[x]` com data está marcado neste arquivo. Trabalho pesado vai para o agy; o Claude planeja, revisa e mergeia. Parar e perguntar ao Lucas em decisão de arquitetura, escopo ou qualquer coisa fora do brief.
+
+## S1 (1 a 7/dez)
+- [x] Probe das lojas nos IPs do GitHub ([rastreador-coletor#2](https://github.com/LucasStop/rastreador-coletor/issues/2)), 2026-12-01: Kabum ok; Pichau e Terabyte bloqueiam em qualquer IP
+- [ ] Spike: `agy -p` aberto por `Process` do Swift, com stdin em pipe e erro de login tratado
+- [ ] Spike de 1 dia: fonte confiável para o uso da cota no DevDeck (sai do escopo se não houver)
+- [ ] DevDeck MVP rodando no Mac
+- [ ] Rastreador com primeiro alerta real
+- [ ] Redesign trânsito: diagnóstico com pelo menos 15 problemas e escopo aprovado
+
+## S2 (8 a 14/dez)
+- [ ] `cm` publicado
+- [ ] `pend` publicado
+
+## S3 (15 a 21/dez)
+- [ ] Hub de estudos: aba de prazos no iPhone com widget
+- [ ] ONG: mapa de perfis e fluxos revisado com a equipe
+- [ ] ONG: modelo de dados e painel de cadastro
+
+## S4 (22 a 28/dez): folga do mês
+- [ ] DevDeck v2 com EAS e health check
+- [ ] Gastos importando o extrato do mês
+- [ ] Corte 1 (28/dez): revisar o que não andou e tirar do plano
+
+## S5 (29/dez a 4/jan)
+- [ ] Cartões com notas reais
+- [ ] Catálogo da ONG no ar
+
+## S6 (5 a 11/jan)
+- [ ] Planejador com o roteiro de abril
+- [ ] Teleprompter: latência medida
+
+## S7 (12 a 18/jan)
+- [ ] Inglês com gravação e transcrição
+- [ ] ONG: doações por Pix e posts
+
+## S8 (19 a 25/jan)
+- [ ] Teleprompter com display simulado
+- [ ] Corte 2 (25/jan): revisar o que não andou e tirar do plano
+
+## S9 (26/jan a 1/fev): folga do mês
+- [ ] ONG: entrega e treinamento da equipe
+
+## S10 a S13 (2 a 28/fev)
+Janela dos redesigns Lattes e SFTP a confirmar (o cronograma do plano é imagem e não veio no Markdown). S13 é folga.
+- [ ] Redesign Lattes: diagnóstico, Figma, protótipo e case study
+- [ ] Redesign SFTP e hospedagem: diagnóstico, Figma, protótipo e case study
+- [ ] Redesign trânsito: Figma, protótipo e case study
+
+## Pronto quando (fechamento das trilhas)
+- [ ] Dev: DevDeck usado 1 semana seguida no trabalho real; `cm` e `pend` com README e instaláveis
+- [ ] Estudo: hub no iPhone via TestFlight com widget; cartões de notas reais; coach grava, transcreve e corrige
+- [ ] Pessoal: alertas reais em pelo menos 5 produtos; gastos do mês importados; roteiro e checklist de viagem prontos
+- [ ] ONG: catálogo no ar, painel de cadastro e doação por Pix em uso pela ONG
+- [ ] Redesigns: 3 casos com diagnóstico, case study, Figma e protótipo publicado

@@ -2,7 +2,9 @@
 
 Central dos projetos das férias (1/dez/2026 a 28/fev/2027): plano, status e links. Cada projeto vive em uma subpasta com repositório próprio (ignorada por este repo).
 
-Plano completo: [docs/plano.md](docs/plano.md). Cortes de escopo no fim das semanas 4 (28/dez) e 8 (25/jan).
+Plano completo: [docs/plano.md](docs/plano.md). Metas marcadas semana a semana em [docs/metas.md](docs/metas.md).
+
+**Goal:** até 28/fev/2027, cumprir o "Pronto quando" das 5 trilhas do plano, cortando sem culpa em 28/dez e 25/jan o que não andou. Cortes de escopo no fim das semanas 4 (28/dez) e 8 (25/jan).
 
 | Projeto | Repo | Trilha | Stack | Próximo marco | Status |
 |---|---|---|---|---|---|
@@ -12,7 +14,7 @@ Plano completo: [docs/plano.md](docs/plano.md). Cortes de escopo no fim das sema
 | Hub de Estudos | [hub-estudos](https://github.com/LucasStop/hub-estudos) | Estudo | SwiftUI (iOS) | Sem 3: prazos + widget | base criada |
 | Teleprompter | [teleprompter-meta](https://github.com/LucasStop/teleprompter-meta) | Estudo | Swift | Sem 8: display simulado | repo existente |
 | Rastreador de Preços (app) | [rastreador-precos](https://github.com/LucasStop/rastreador-precos) | Pessoal | SwiftUI | Sem 1: primeiro alerta | base criada |
-| Rastreador de Preços (coletor) | [rastreador-coletor](https://github.com/LucasStop/rastreador-coletor) | Pessoal | Node/TS + Playwright | Sem 1: primeiro alerta | base criada |
+| Rastreador de Preços (coletor) | [rastreador-coletor](https://github.com/LucasStop/rastreador-coletor) | Pessoal | Node/TS + Playwright | Sem 1: primeiro alerta | probe feito: só Kabum responde |
 | Gastos e Assinaturas | [gastos](https://github.com/LucasStop/gastos) | Pessoal | SwiftUI | Sem 4: extrato do mês | base criada |
 | Planejador de Viagem | [viagem](https://github.com/LucasStop/viagem) | Pessoal | SwiftUI | Sem 6: roteiro de abril | base criada |
 | Adote um Vira Lata (painel) | [ong-painel](https://github.com/LucasStop/ong-painel) | ONG | Laravel + MySQL | Sem 3: perfis e cadastro | base criada |
