@@ -14,7 +14,7 @@ Fonte única das metas do [plano](plano.md). Cada meta vira uma issue no repo do
 - [x] Probe das lojas nos IPs do GitHub ([rastreador-coletor#2](https://github.com/LucasStop/rastreador-coletor/issues/2)), 2026-12-01: Kabum ok; Pichau e Terabyte bloqueiam em qualquer IP
 - [x] Spike: `agy -p` aberto por `Process` do Swift, com stdin em pipe e erro de login tratado ([devdeck#26](https://github.com/LucasStop/devdeck/issues/26)), 2026-12-01: `Pipe` puro basta, sem PTY; sem sessão o `agy` espera o OAuth e o runner devolve erro de login
 - [x] Spike de 1 dia: fonte confiável para o uso da cota no DevDeck ([devdeck#21](https://github.com/LucasStop/devdeck/issues/21)), 2026-12-01: sem fonte local confiável, saiu do escopo
-- [ ] DevDeck MVP rodando no Mac (notificação [devdeck#18](https://github.com/LucasStop/devdeck/issues/18), IDV [devdeck#52](https://github.com/LucasStop/devdeck/issues/52) e validação do Lucas no uso real)
+- [x] DevDeck MVP rodando no Mac, 2026-12-01 (notificação [devdeck#18](https://github.com/LucasStop/devdeck/issues/18), IDV [devdeck#52](https://github.com/LucasStop/devdeck/issues/52) e validação do Lucas no uso real, feita)
 - [ ] Rastreador-coletor com primeiro alerta real da Kabum ([rastreador-coletor#18](https://github.com/LucasStop/rastreador-coletor/issues/18)); o app iOS fica na S2
 - [x] Redesign trânsito: diagnóstico com pelo menos 15 problemas e escopo aprovado ([redesign-transito#2](https://github.com/LucasStop/redesign-transito/issues/2)), 2026-12-01: 29 problemas, escopo aprovado
 
