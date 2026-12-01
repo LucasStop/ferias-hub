@@ -34,3 +34,4 @@ Teleprompter segue no fluxo do repo existente.
 - Nenhum projeto começa sem a Definição de Pronto no `docs/brief.md` e sem arquitetura e testes aprovados.
 - iOS: testar em aparelho físico antes de fechar tarefa.
 - Atualizar a coluna Status ao fechar cada marco.
+- PAT do `PROJECT_TOKEN` expira em 1/mar/2027: gerar outro (classic, escopos `repo` + `project`) e rodar `bash scripts/set-project-token.sh`.
