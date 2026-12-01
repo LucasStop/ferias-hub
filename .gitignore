@@ -24,8 +24,9 @@ test-results/
 .idea/
 .vscode/
 
-# Override pessoal da CLI de IA
+# Override pessoal da CLI de IA e passagem de sessão
 CLAUDE.local.md
+HANDOFF.md
 
 # Projetos das férias: cada um é um repo próprio
 /devdeck/
