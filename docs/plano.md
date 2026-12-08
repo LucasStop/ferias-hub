@@ -11,7 +11,7 @@ Em 13 semanas (1/dez a 28/fev) saem 10 projetos de uso próprio e 3 redesigns co
 | Trilha | Projetos | Pronto quando |
 | --- | --- | --- |
 | Dev | DevDeck (menu bar), CLI de commit/PR em PT-BR, pendências por repo | DevDeck usado por 1 semana seguida no trabalho real; CLI com README e instalável |
-| Estudo | Hub de prazos, notas para flashcards, coach de inglês + teleprompter | Hub no iPhone via TestFlight com widget; flashcards gerados de notas reais; coach grava, transcreve e corrige |
+| Estudo | Hub de prazos, notas para flashcards, coach de inglês + teleprompter | Hub instalado no iPhone com widget; flashcards gerados de notas reais; coach grava, transcreve e corrige |
 | Pessoal | Rastreador de preços, gastos e assinaturas, planejador de viagem | Alertas reais disparando em pelo menos 5 produtos; gastos do mês importados; roteiro e checklist de viagem prontos |
 | ONG | Plataforma white label de adoção e doações | Duas ONGs isoladas na demonstração publicada, cada uma com catálogo, painel de cadastro e doação por Pix |
 | Redesigns | 3 casos (gov.br/Detran, Lattes, cliente SFTP e painel de hospedagem) | Cada um com diagnóstico, case study, Figma e protótipo do fluxo principal publicado |
