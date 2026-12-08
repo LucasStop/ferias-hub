@@ -19,8 +19,8 @@ Fonte única das metas do [plano](plano.md). Cada meta vira uma issue no repo do
 - [x] Redesign trânsito: diagnóstico com pelo menos 15 problemas e escopo aprovado ([redesign-transito#2](https://github.com/LucasStop/redesign-transito/issues/2)), 2026-12-01: 29 problemas, escopo aprovado
 
 ## S2 (8 a 14/dez)
-- [ ] `cm` publicado
-- [ ] `pend` publicado
+- [x] `cm` publicado ([cm#4](https://github.com/LucasStop/cm/issues/4)), 2026-12-08: instalável pelo GitHub, sem npm
+- [x] `pend` publicado ([pend#4](https://github.com/LucasStop/pend/issues/4)), 2026-12-08: instalável pelo GitHub, sem npm
 - [ ] Rastreador-precos (app iOS): IDV (B00), protótipos e 5 produtos reais por 3 dias no aparelho ([rastreador-precos#19](https://github.com/LucasStop/rastreador-precos/issues/19))
 
 ## S3 (15 a 21/dez)
