@@ -135,8 +135,8 @@ Revisto em 2026-12-08: em vez de um site sob medida, um produto próprio que qua
 | Parte | Stack | MVP (até 28/fev) | Depois |
 | --- | --- | --- | --- |
 | Base multi-ONG | Laravel, MySQL | Dados isolados por ONG, marca por ONG (nome, logo, cor), ONG criada manualmente por você | Cadastro autônomo, planos e cobrança, domínio próprio |
-| Painel da equipe | Laravel | Cadastro de animais, status (disponível, em tratamento, adotado) e fila de interessados | Ficha de saúde, vacinas, termo de adoção em PDF, voluntários temporários (cadastro, aprovação, presença, avaliação, lote) |
-| Catálogo público | Next.js | Um catálogo por ONG, lista e página do animal, interesse por WhatsApp | Filtros por porte e idade, página compartilhável |
+| Painel da equipe | Next.js sobre a API Laravel | Cadastro de animais, status (disponível, em tratamento, adotado) e fila de interessados | Ficha de saúde, vacinas, termo de adoção em PDF, voluntários temporários (cadastro, aprovação, presença, avaliação, lote) |
+| Catálogo público | Next.js | Um catálogo por ONG, lista e página do animal, formulário de interesse que leva ao WhatsApp | Filtros por porte e idade, página compartilhável |
 | Doações | Pix | QR Code com a chave da própria ONG e campanhas com meta e valor informado pela equipe | Prestação de contas por campanha |
 | Posts | IA por API | Fora do MVP | Legenda e card de adoção a partir da ficha, com chave de API e modelo barato |
 
