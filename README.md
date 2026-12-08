@@ -11,7 +11,7 @@ Plano completo: [docs/plano.md](docs/plano.md). Metas marcadas semana a semana e
 | DevDeck | [devdeck](https://github.com/LucasStop/devdeck) | Dev | SwiftUI (macOS) | Sem 1: MVP no Mac | MVP no Mac (2026-12-01) |
 | cm | [cm](https://github.com/LucasStop/cm) | Dev | Node/TS CLI | Sem 2: publicado | publicado no GitHub (2026-12-08) |
 | pend | [pend](https://github.com/LucasStop/pend) | Dev | Node/TS CLI | Sem 2: publicado | publicado no GitHub (2026-12-08) |
-| Hub de Estudos | [hub-estudos](https://github.com/LucasStop/hub-estudos) | Estudo | SwiftUI (iOS) | Sem 3: prazos + widget | base criada |
+| Hub de Estudos | [hub-estudos](https://github.com/LucasStop/hub-estudos) | Estudo | SwiftUI (iOS) | Sem 3: prazos + widget | no iPhone, aba Prazos com widget (2026-12-08) |
 | Teleprompter | [teleprompter-meta](https://github.com/LucasStop/teleprompter-meta) | Estudo | Swift | Sem 8: display simulado | repo existente |
 | Rastreador de Preços (app) | [rastreador-precos](https://github.com/LucasStop/rastreador-precos) | Pessoal | SwiftUI | Sem 2: 5 produtos por 3 dias | no iPhone, em uso desde 2026-12-08 |
 | Rastreador de Preços (coletor) | [rastreador-coletor](https://github.com/LucasStop/rastreador-coletor) | Pessoal | Node/TS + Playwright | Sem 1: primeiro alerta | S1 feita: coleta diária e alerta (só Kabum) |
