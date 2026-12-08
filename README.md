@@ -14,7 +14,7 @@ Plano completo: [docs/plano.md](docs/plano.md). Metas marcadas semana a semana e
 | Hub de Estudos | [hub-estudos](https://github.com/LucasStop/hub-estudos) | Estudo | SwiftUI (iOS) | Sem 3: prazos + widget | base criada |
 | Teleprompter | [teleprompter-meta](https://github.com/LucasStop/teleprompter-meta) | Estudo | Swift | Sem 8: display simulado | repo existente |
 | Rastreador de Preços (app) | [rastreador-precos](https://github.com/LucasStop/rastreador-precos) | Pessoal | SwiftUI | Sem 1: primeiro alerta | base criada |
-| Rastreador de Preços (coletor) | [rastreador-coletor](https://github.com/LucasStop/rastreador-coletor) | Pessoal | Node/TS + Playwright | Sem 1: primeiro alerta | probe feito: só Kabum responde |
+| Rastreador de Preços (coletor) | [rastreador-coletor](https://github.com/LucasStop/rastreador-coletor) | Pessoal | Node/TS + Playwright | Sem 1: primeiro alerta | S1 feita: coleta diária e alerta (só Kabum) |
 | Gastos e Assinaturas | [gastos](https://github.com/LucasStop/gastos) | Pessoal | SwiftUI | Sem 4: extrato do mês | base criada |
 | Planejador de Viagem | [viagem](https://github.com/LucasStop/viagem) | Pessoal | SwiftUI | Sem 6: roteiro de abril | base criada |
 | Adote um Vira Lata (painel) | [ong-painel](https://github.com/LucasStop/ong-painel) | ONG | Laravel + MySQL | Sem 3: perfis e cadastro | base criada |
