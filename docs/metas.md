@@ -25,8 +25,7 @@ Fonte única das metas do [plano](plano.md). Cada meta vira uma issue no repo do
 
 ## S3 (15 a 21/dez)
 - [ ] Hub de estudos: aba de prazos no iPhone com widget
-- [ ] ONG: mapa de perfis e fluxos revisado com a equipe
-- [ ] ONG: modelo de dados e painel de cadastro
+- [ ] ONG: mapa de perfis e fluxos, modelo de dados multi-ONG, arquitetura e testes aprovados
 
 ## S4 (22 a 28/dez): folga do mês
 - [ ] DevDeck v2 com EAS e health check
@@ -35,7 +34,7 @@ Fonte única das metas do [plano](plano.md). Cada meta vira uma issue no repo do
 
 ## S5 (29/dez a 4/jan)
 - [ ] Cartões com notas reais
-- [ ] Catálogo da ONG no ar
+- [ ] ONG: painel de cadastro com isolamento entre ONGs
 
 ## S6 (5 a 11/jan)
 - [ ] Planejador com o roteiro de abril
@@ -43,14 +42,14 @@ Fonte única das metas do [plano](plano.md). Cada meta vira uma issue no repo do
 
 ## S7 (12 a 18/jan)
 - [ ] Inglês com gravação e transcrição
-- [ ] ONG: doações por Pix e posts
+- [ ] ONG: catálogo público com a marca de cada ONG
 
 ## S8 (19 a 25/jan)
 - [ ] Teleprompter com display simulado
 - [ ] Corte 2 (25/jan): revisar o que não andou e tirar do plano
 
 ## S9 (26/jan a 1/fev): folga do mês
-- [ ] ONG: entrega e treinamento da equipe
+- [ ] ONG: doação por Pix e demonstração publicada com duas ONGs
 
 ## S10 a S13 (2 a 28/fev)
 Janela dos redesigns Lattes e SFTP a confirmar (o cronograma do plano é imagem e não veio no Markdown). S13 é folga.
@@ -62,5 +61,5 @@ Janela dos redesigns Lattes e SFTP a confirmar (o cronograma do plano é imagem 
 - [ ] Dev: DevDeck usado 1 semana seguida no trabalho real; `cm` e `pend` com README e instaláveis
 - [ ] Estudo: hub no iPhone via TestFlight com widget; cartões de notas reais; coach grava, transcreve e corrige
 - [ ] Pessoal: alertas reais em pelo menos 5 produtos; gastos do mês importados; roteiro e checklist de viagem prontos
-- [ ] ONG: catálogo no ar, painel de cadastro e doação por Pix em uso pela ONG
+- [ ] ONG: demonstração publicada com duas ONGs isoladas, cada uma com catálogo, painel de cadastro e doação por Pix
 - [ ] Redesigns: 3 casos com diagnóstico, case study, Figma e protótipo publicado
