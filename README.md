@@ -29,7 +29,8 @@ Plano completo: [docs/plano.md](docs/plano.md). Metas marcadas semana a semana e
 |---|---|
 | [#13 Férias Dev+Estudo](https://github.com/users/LucasStop/projects/13) | ferias-hub, devdeck, cm, pend, hub-estudos |
 | [#14 Férias Pessoal](https://github.com/users/LucasStop/projects/14) | rastreador-precos, rastreador-coletor, gastos, viagem |
-| [#15 Férias ONG+Redesigns](https://github.com/users/LucasStop/projects/15) | ong-api, ong-painel, ong-catalogo, redesign-transito, redesign-lattes, redesign-sftp |
+| [#15 Férias Redesigns](https://github.com/users/LucasStop/projects/15) | redesign-transito, redesign-lattes, redesign-sftp |
+| [#16 Plataforma de Adoção](https://github.com/users/LucasStop/projects/16) | ong-api, ong-painel, ong-catalogo |
 
 Teleprompter segue no fluxo do repo existente.
 
