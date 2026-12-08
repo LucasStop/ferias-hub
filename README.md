@@ -17,9 +17,9 @@ Plano completo: [docs/plano.md](docs/plano.md). Metas marcadas semana a semana e
 | Rastreador de Preços (coletor) | [rastreador-coletor](https://github.com/LucasStop/rastreador-coletor) | Pessoal | Node/TS + Playwright | Sem 1: primeiro alerta | S1 feita: coleta diária e alerta (só Kabum) |
 | Gastos e Assinaturas | [gastos](https://github.com/LucasStop/gastos) | Pessoal | SwiftUI | Sem 4: extrato do mês | base criada |
 | Planejador de Viagem | [viagem](https://github.com/LucasStop/viagem) | Pessoal | SwiftUI | Sem 6: roteiro de abril | base criada |
-| Adote um Vira Lata (API) | [ong-api](https://github.com/LucasStop/ong-api) | ONG | Laravel + MySQL | Sem 3: modelo multi-ONG | perfis e fluxos aprovados |
-| Adote um Vira Lata (painel) | [ong-painel](https://github.com/LucasStop/ong-painel) | ONG | Next.js | Sem 5: cadastro | base criada |
-| Adote um Vira Lata (catálogo) | [ong-catalogo](https://github.com/LucasStop/ong-catalogo) | ONG | Next.js | Sem 7: catálogo por marca | base criada |
+| Adote um Vira Lata (API) | [ong-api](https://github.com/ong-plataforma/ong-api) | ONG | Laravel + MySQL | Sem 3: modelo multi-ONG | perfis e fluxos aprovados |
+| Adote um Vira Lata (painel) | [ong-painel](https://github.com/ong-plataforma/ong-painel) | ONG | Next.js | Sem 5: cadastro | base criada |
+| Adote um Vira Lata (catálogo) | [ong-catalogo](https://github.com/ong-plataforma/ong-catalogo) | ONG | Next.js | Sem 7: catálogo por marca | base criada |
 | Redesign: Trânsito e gov.br | [redesign-transito](https://github.com/LucasStop/redesign-transito) | Redesign | Next.js | Figma e protótipo | diagnóstico feito, escopo aprovado |
 | Redesign: Lattes | [redesign-lattes](https://github.com/LucasStop/redesign-lattes) | Redesign | Next.js | Diagnóstico | base criada |
 | Redesign: SFTP e Hospedagem | [redesign-sftp](https://github.com/LucasStop/redesign-sftp) | Redesign | SwiftUI (macOS) | Diagnóstico | base criada |
@@ -30,7 +30,7 @@ Plano completo: [docs/plano.md](docs/plano.md). Metas marcadas semana a semana e
 | [#13 Férias Dev+Estudo](https://github.com/users/LucasStop/projects/13) | ferias-hub, devdeck, cm, pend, hub-estudos |
 | [#14 Férias Pessoal](https://github.com/users/LucasStop/projects/14) | rastreador-precos, rastreador-coletor, gastos, viagem |
 | [#15 Férias Redesigns](https://github.com/users/LucasStop/projects/15) | redesign-transito, redesign-lattes, redesign-sftp |
-| [#16 Plataforma de Adoção](https://github.com/users/LucasStop/projects/16) | ong-api, ong-painel, ong-catalogo |
+| [Plataforma de Adoção](https://github.com/orgs/ong-plataforma/projects/1) (organização `ong-plataforma`) | ong-api, ong-painel, ong-catalogo |
 
 Teleprompter segue no fluxo do repo existente.
 
