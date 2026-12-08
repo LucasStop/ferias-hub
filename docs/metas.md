@@ -59,7 +59,7 @@ Janela dos redesigns Lattes e SFTP a confirmar (o cronograma do plano é imagem 
 
 ## Pronto quando (fechamento das trilhas)
 - [ ] Dev: DevDeck usado 1 semana seguida no trabalho real; `cm` e `pend` com README e instaláveis
-- [ ] Estudo: hub no iPhone via TestFlight com widget; cartões de notas reais; coach grava, transcreve e corrige
+- [ ] Estudo: hub instalado no iPhone com widget; cartões de notas reais; coach grava, transcreve e corrige
 - [ ] Pessoal: alertas reais em pelo menos 5 produtos; gastos do mês importados; roteiro e checklist de viagem prontos
 - [ ] ONG: demonstração publicada com duas ONGs isoladas, cada uma com catálogo, painel de cadastro e doação por Pix
 - [ ] Redesigns: 3 casos com diagnóstico, case study, Figma e protótipo publicado
