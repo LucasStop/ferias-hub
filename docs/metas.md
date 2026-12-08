@@ -24,7 +24,7 @@ Fonte única das metas do [plano](plano.md). Cada meta vira uma issue no repo do
 - [ ] Rastreador-precos (app iOS): IDV (B00), protótipos e 5 produtos reais por 3 dias no aparelho ([rastreador-precos#19](https://github.com/LucasStop/rastreador-precos/issues/19))
 
 ## S3 (15 a 21/dez)
-- [ ] Hub de estudos: aba de prazos no iPhone com widget
+- [x] Hub de estudos: aba de prazos no iPhone com widget ([hub-estudos#9](https://github.com/LucasStop/hub-estudos/issues/9)), 2026-12-08: instalação direta; widget e aviso de 24h conferidos no aparelho
 - [ ] ONG: mapa de perfis e fluxos, modelo de dados multi-ONG, arquitetura e testes aprovados
 
 ## S4 (22 a 28/dez): folga do mês
