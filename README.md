@@ -17,7 +17,7 @@ Plano completo: [docs/plano.md](docs/plano.md). Metas marcadas semana a semana e
 | Rastreador de Preços (coletor) | [rastreador-coletor](https://github.com/LucasStop/rastreador-coletor) | Pessoal | Node/TS + Playwright | Sem 1: primeiro alerta | S1 feita: coleta diária e alerta (só Kabum) |
 | Gastos e Assinaturas | [gastos](https://github.com/LucasStop/gastos) | Pessoal | SwiftUI | Sem 4: extrato do mês | base criada |
 | Planejador de Viagem | [viagem](https://github.com/LucasStop/viagem) | Pessoal | SwiftUI | Sem 6: roteiro de abril | base criada |
-| Adote um Vira Lata (API) | [ong-api](https://github.com/ong-plataforma/ong-api) | ONG | Laravel + MySQL | Sem 3: modelo multi-ONG | perfis e fluxos aprovados |
+| Adote um Vira Lata (API) | [ong-api](https://github.com/ong-plataforma/ong-api) | ONG | Laravel + MySQL | Sem 3: modelo multi-ONG | arquitetura, dados e testes aprovados (2026-12-08) |
 | Adote um Vira Lata (painel) | [ong-painel](https://github.com/ong-plataforma/ong-painel) | ONG | Next.js | Sem 5: cadastro | base criada |
 | Adote um Vira Lata (catálogo) | [ong-catalogo](https://github.com/ong-plataforma/ong-catalogo) | ONG | Next.js | Sem 7: catálogo por marca | base criada |
 | Redesign: Trânsito e gov.br | [redesign-transito](https://github.com/LucasStop/redesign-transito) | Redesign | Next.js | Figma e protótipo | diagnóstico feito, escopo aprovado |

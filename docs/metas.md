@@ -25,7 +25,7 @@ Fonte única das metas do [plano](plano.md). Cada meta vira uma issue no repo do
 
 ## S3 (15 a 21/dez)
 - [x] Hub de estudos: aba de prazos no iPhone com widget ([hub-estudos#9](https://github.com/LucasStop/hub-estudos/issues/9)), 2026-12-08: instalação direta; widget e aviso de 24h conferidos no aparelho
-- [ ] ONG: mapa de perfis e fluxos, modelo de dados multi-ONG, arquitetura e testes aprovados
+- [x] ONG: mapa de perfis e fluxos, modelo de dados multi-ONG, arquitetura e testes aprovados (ong-plataforma/ong-api #16), 2026-12-08: com revisão de LGPD
 
 ## S4 (22 a 28/dez): folga do mês
 - [ ] DevDeck v2 com EAS e health check
