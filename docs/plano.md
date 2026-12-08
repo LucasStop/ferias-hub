@@ -13,7 +13,7 @@ Em 13 semanas (1/dez a 28/fev) saem 10 projetos de uso próprio e 3 redesigns co
 | Dev | DevDeck (menu bar), CLI de commit/PR em PT-BR, pendências por repo | DevDeck usado por 1 semana seguida no trabalho real; CLI com README e instalável |
 | Estudo | Hub de prazos, notas para flashcards, coach de inglês + teleprompter | Hub no iPhone via TestFlight com widget; flashcards gerados de notas reais; coach grava, transcreve e corrige |
 | Pessoal | Rastreador de preços, gastos e assinaturas, planejador de viagem | Alertas reais disparando em pelo menos 5 produtos; gastos do mês importados; roteiro e checklist de viagem prontos |
-| ONG | Gestão de animais, adotantes e doações | Catálogo público no ar, painel de cadastro e doação por Pix em uso pela ONG |
+| ONG | Plataforma white label de adoção e doações | Duas ONGs isoladas na demonstração publicada, cada uma com catálogo, painel de cadastro e doação por Pix |
 | Redesigns | 3 casos (gov.br/Detran, Lattes, cliente SFTP e painel de hospedagem) | Cada um com diagnóstico, case study, Figma e protótipo do fluxo principal publicado |
 
 Regra para todos: nenhum projeto começa sem a sua Definição de Pronto escrita (seção Briefs) e nenhum fecha sem testes no aparelho físico quando for iOS.
@@ -128,32 +128,34 @@ Três apps nativos em SwiftUI para iPhone e Mac, com dados locais (SwiftData) e 
 2. Semana 4: gastos importando o extrato do mês.
 3. Semana 6: planejador com o roteiro de abril.
 
-## Trilha ONG: Adote um Vira Lata
+## Trilha ONG: plataforma white label de adoção
 
-Um site com catálogo público de animais e um painel de gestão para a equipe, para tirar cadastro, adoção e doação de planilhas e conversas soltas. É o projeto com mais impacto fora de você, então entra no calendário com dono e data.
+Revisto em 2026-12-08: em vez de um site sob medida, um produto próprio que qualquer ONG de animais pode contratar e usar com a sua marca. A Adote um Vira Lata é o primeiro cliente piloto, sem reunião marcada por enquanto.
 
-| Parte | Stack | MVP | Depois |
+| Parte | Stack | MVP (até 28/fev) | Depois |
 | --- | --- | --- | --- |
-| Catálogo público | Next.js | Lista e página de cada animal com fotos, história e botão de interesse por WhatsApp | Filtros por porte e idade, página de animal compartilhável nas redes |
-| Painel da equipe | Laravel, MySQL | Cadastro de animais, status (disponível, em tratamento, adotado) e fila de interessados | Ficha de saúde, histórico de vacinas, termo de adoção em PDF |
-| Doações | Pix | Página com QR Code e lista de campanhas ativas com meta e valor arrecadado | Prestação de contas pública por campanha |
-| Posts | Script com `claude -p` | Gera legenda e texto de adoção a partir da ficha do animal | Gera o card de imagem pronto para Instagram |
+| Base multi-ONG | Laravel, MySQL | Dados isolados por ONG, marca por ONG (nome, logo, cor), ONG criada manualmente por você | Cadastro autônomo, planos e cobrança, domínio próprio |
+| Painel da equipe | Laravel | Cadastro de animais, status (disponível, em tratamento, adotado) e fila de interessados | Ficha de saúde, vacinas, termo de adoção em PDF, voluntários temporários (cadastro, aprovação, presença, avaliação, lote) |
+| Catálogo público | Next.js | Um catálogo por ONG, lista e página do animal, interesse por WhatsApp | Filtros por porte e idade, página compartilhável |
+| Doações | Pix | QR Code com a chave da própria ONG e campanhas com meta e valor informado pela equipe | Prestação de contas por campanha |
+| Posts | IA por API | Fora do MVP | Legenda e card de adoção a partir da ficha, com chave de API e modelo barato |
 
 **Decisões já tomadas.**
 
-- Laravel no painel porque você já domina e já opera infra Laravel; o catálogo em Next.js consome a API do painel.
-- Dados de adotantes ficam só no painel, nunca no catálogo público.
-- A ONG decide o que é público: nada vai ao ar sem a coordenação aprovar o cadastro do animal.
-- Acesso por perfis (roles): cada perfil vê dados diferentes no app, como relatórios, imagens, adoção e financeiro. Perfis a mapear: equipe da ONG; ajudantes de faculdades, escolas e outros voluntários temporários, com formulário de presença por dia e avaliação no final; e visitantes que só consultam os animais para adoção. O mapa de perfis e fluxos vem antes do modelo de dados.
-- Ajudantes temporários se cadastram sozinhos e informam o período do contrato com a faculdade ou escola; a coordenação aprova. Prever também cadastro em massa por lote.
-- Visitantes veem o catálogo sem conta; só precisam se identificar para falar com a ONG.
+- O isolamento entre ONGs entra no modelo de dados desde o início e tem teste automatizado.
+- Dados de adotantes ficam só no painel, nunca no catálogo público. Você passa a ser operador desses dados pela LGPD; cada ONG é a controladora.
+- Nada vai ao ar sem a coordenação da ONG aprovar o cadastro do animal.
+- A doação vai direto para a chave Pix da ONG; a plataforma não recebe nem repassa dinheiro.
+- Perfis do MVP: coordenação, cuidado e saúde, financeiro e visitante (sem conta). Ajudante temporário fica para depois.
+- Sem cadastro autônomo e sem cobrança até 28/fev.
+- Os perfis e fluxos partem de suposições, marcadas como tal até uma ONG real validar.
 
 **Marcos.**
 
-1. Semana 3: mapa de perfis e fluxos, modelo de dados e painel de cadastro.
-2. Semana 5: catálogo público no ar.
-3. Semana 7: doações e posts.
-4. Semana 9: entrega e treinamento da equipe.
+1. Semana 3: mapa de perfis e fluxos, modelo de dados multi-ONG, arquitetura e testes aprovados.
+2. Semana 5: painel de cadastro com isolamento entre ONGs.
+3. Semana 7: catálogo público com a marca de cada ONG.
+4. Semana 9: doação por Pix e demonstração publicada com duas ONGs (a piloto e uma fictícia).
 
 ## Trilha Redesigns
 
@@ -286,7 +288,7 @@ O maior risco é escopo: são 13 frentes para 13 semanas. Por isso há dois pont
 | Scrapers quebram ou são bloqueados | Rastreador sem dados | Testes com HTML salvo, 3 lojas só, VPS no Brasil se o GitHub for bloqueado, Firecrawl como reserva |
 | Latência do teleprompter | Resposta chega tarde demais | Respostas pré-preparadas para as perguntas mais prováveis |
 | Redesign de serviço público parecer o site real | Confusão e risco de golpe | Conceito não oficial, marca própria, sem login funcional |
-| ONG sem tempo para validar | Catálogo não entra no ar | Marcar a revisão com a equipe na semana 3 e na semana 9 |
+| Produto ONG construído sem usuário real | Fluxos errados e nenhum cliente | MVP pequeno; mostrar a demonstração à ONG piloto antes de investir em cobrança e cadastro autônomo |
 
 **Decisões em aberto.**
 
@@ -296,7 +298,7 @@ O maior risco é escopo: são 13 frentes para 13 semanas. Por isso há dois pont
 - [x] Uso da assinatura nos projetos pessoais aprovado; a IA dos apps pessoais fica em scripts offline com claude -p, um app da ONG que precisar de IA usa chave de API com modelo barato, e não há login de IA dentro dos apps
 - [x] Lista de perfis da ONG aprovada: coordenação, cuidado e saúde, financeiro, ajudante temporário e visitante
 - [x] Coletor confirmado no GitHub Actions, com dados no Supabase gratuito; planos B e C: VM da Oracle e Nitro
-- [ ] Detalhar o que cada perfil da ONG vê e o fluxo de cada um, com a equipe (semana 3)
+- [ ] Detalhar o que cada perfil da ONG vê e o fluxo de cada um (semana 3, por suposição) e validar com uma ONG real quando houver conversa
 
 **Fontes.** Páginas consultadas por trechos de busca, não abertas por inteiro: [relatório de UX da Carteira Digital de Trânsito](https://www.gov.br/transportes/pt-br/assuntos/transformacao-digital/arquivos/experiencia-do-usuario/6-jornada-do-usuario-relatorio_cdt-crlv_final.pdf), [redesign de portal de trânsito (LASDIGOV 2026)](https://sol.sbc.org.br/index.php/wcge/article/view/43602), [redesign do Lattes (TCC UFC)](https://repositorio.ufc.br/ri/bitstream/riufc/73731/1/2023_tcc_aasgomes.pdf), [Obsidian: conectores oficiais](https://betanews.com/article/obsidian-ai-agent-connectors/), [DeployBar](https://apps.apple.com/app/id6761077944), [ShipBoard](https://www.producthunt.com/p/shipboard-4/shipboard-4).
 
