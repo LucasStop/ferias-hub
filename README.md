@@ -20,6 +20,7 @@ Plano completo: [docs/plano.md](docs/plano.md). Metas marcadas semana a semana e
 | Adote um Vira Lata (API) | [ong-api](https://github.com/ong-plataforma/ong-api) | ONG | Laravel + MySQL | Sem 3: modelo multi-ONG | arquitetura, dados e testes aprovados (2026-12-08) |
 | Adote um Vira Lata (painel) | [ong-painel](https://github.com/ong-plataforma/ong-painel) | ONG | Next.js | Sem 5: cadastro | base criada |
 | Adote um Vira Lata (catálogo) | [ong-catalogo](https://github.com/ong-plataforma/ong-catalogo) | ONG | Next.js | Sem 7: catálogo por marca | base criada |
+| Plataforma de Adoção (documentação) | [ong-docs](https://github.com/ong-plataforma/ong-docs) | ONG | Documentação e Figma | Antes do código | repo criado em 2026-12-09; migração dos docs feita |
 | Redesign: Trânsito e gov.br | [redesign-transito](https://github.com/LucasStop/redesign-transito) | Redesign | Next.js | Figma e protótipo | diagnóstico feito, escopo aprovado |
 | Redesign: Lattes | [redesign-lattes](https://github.com/LucasStop/redesign-lattes) | Redesign | Next.js | Diagnóstico | base criada |
 | Redesign: SFTP e Hospedagem | [redesign-sftp](https://github.com/LucasStop/redesign-sftp) | Redesign | SwiftUI (macOS) | Diagnóstico | base criada |
@@ -30,7 +31,7 @@ Plano completo: [docs/plano.md](docs/plano.md). Metas marcadas semana a semana e
 | [#13 Férias Dev+Estudo](https://github.com/users/LucasStop/projects/13) | ferias-hub, devdeck, cm, pend, hub-estudos |
 | [#14 Férias Pessoal](https://github.com/users/LucasStop/projects/14) | rastreador-precos, rastreador-coletor, gastos, viagem |
 | [#15 Férias Redesigns](https://github.com/users/LucasStop/projects/15) | redesign-transito, redesign-lattes, redesign-sftp |
-| [Plataforma de Adoção](https://github.com/orgs/ong-plataforma/projects/1) (organização `ong-plataforma`) | ong-api, ong-painel, ong-catalogo |
+| [Plataforma de Adoção](https://github.com/orgs/ong-plataforma/projects/1) (organização `ong-plataforma`) | ong-api, ong-painel, ong-catalogo, ong-docs |
 
 Teleprompter segue no fluxo do repo existente.
 
