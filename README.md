@@ -18,8 +18,8 @@ Plano completo: [docs/plano.md](docs/plano.md). Metas marcadas semana a semana e
 | Gastos e Assinaturas | [gastos](https://github.com/LucasStop/gastos) | Pessoal | SwiftUI | — | cortado do plano no Corte 1 (2026-12-21) |
 | Planejador de Viagem | [viagem](https://github.com/LucasStop/viagem) | Pessoal | SwiftUI | Sem 6: roteiro de abril | adiado no Corte 1 (2026-12-21): volta só se sobrar tempo depois da S9 |
 | Adote um Vira Lata (API) | [ong-api](https://github.com/ong-plataforma/ong-api) | ONG | Laravel + MySQL | Sem 3: modelo multi-ONG | arquitetura, dados e testes aprovados (2026-12-08) |
-| Adote um Vira Lata (painel) | [ong-painel](https://github.com/ong-plataforma/ong-painel) | ONG | Next.js | Sem 5: cadastro | base criada |
-| Adote um Vira Lata (catálogo) | [ong-catalogo](https://github.com/ong-plataforma/ong-catalogo) | ONG | Next.js | Sem 7: catálogo por marca | base criada |
+| Adote um Vira Lata (painel) | [ong-painel](https://github.com/ong-plataforma/ong-painel) | ONG | Next.js | Sem 5: cadastro | base criada; docs aprovados (2026-12-21) |
+| Adote um Vira Lata (catálogo) | [ong-catalogo](https://github.com/ong-plataforma/ong-catalogo) | ONG | Next.js | Sem 7: catálogo por marca | base criada; docs aprovados (2026-12-21) |
 | Plataforma de Adoção (documentação) | [ong-docs](https://github.com/ong-plataforma/ong-docs) | ONG | Documentação e Figma | Antes do código | repo criado em 2026-12-09; migração dos docs feita |
 | Redesign: Trânsito e gov.br | [redesign-transito](https://github.com/LucasStop/redesign-transito) | Redesign | Next.js | Figma e protótipo | diagnóstico feito, escopo aprovado |
 | Redesign: Lattes | [redesign-lattes](https://github.com/LucasStop/redesign-lattes) | Redesign | Next.js | Diagnóstico | base criada; só na janela de fevereiro (S10 a S13) |
