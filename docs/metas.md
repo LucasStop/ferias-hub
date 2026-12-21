@@ -34,7 +34,7 @@ Fonte única das metas do [plano](plano.md). Cada meta vira uma issue no repo do
 
 ## S5 (29/dez a 4/jan)
 - [ ] Cartões com notas reais
-- [ ] ONG: painel de cadastro com isolamento entre ONGs
+- [x] ONG: painel de cadastro com isolamento entre ONGs ([ferias-hub#](https://github.com/LucasStop/ferias-hub/issues/)), 2026-12-21
 
 ## S6 (5 a 11/jan)
 - [ ] ~~Planejador com o roteiro de abril~~ adiado no Corte 1 (2026-12-21): só entra de volta se sobrar tempo depois da S9
@@ -42,7 +42,7 @@ Fonte única das metas do [plano](plano.md). Cada meta vira uma issue no repo do
 
 ## S7 (12 a 18/jan)
 - [ ] Inglês com gravação e transcrição
-- [ ] ONG: catálogo público com a marca de cada ONG
+- [x] ONG: catálogo público com a marca de cada ONG ([ferias-hub#](https://github.com/LucasStop/ferias-hub/issues/)), 2026-12-21
 
 ## S8 (19 a 25/jan)
 - [ ] Teleprompter com display simulado
