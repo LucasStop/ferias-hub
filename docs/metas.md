@@ -28,16 +28,16 @@ Fonte única das metas do [plano](plano.md). Cada meta vira uma issue no repo do
 - [x] ONG: mapa de perfis e fluxos, modelo de dados multi-ONG, arquitetura e testes aprovados (ong-plataforma/ong-api #16), 2026-12-08: com revisão de LGPD
 
 ## S4 (22 a 28/dez): folga do mês
-- [ ] DevDeck v2 com EAS e health check
-- [ ] Gastos importando o extrato do mês
-- [ ] Corte 1 (28/dez): revisar o que não andou e tirar do plano
+- [x] DevDeck v2 com EAS e health check ([devdeck#82](https://github.com/LucasStop/devdeck/issues/82)), 2026-12-21: abas EAS e Servidores (HTTP, SFTP, SSH), Ajustes em duas colunas, notificação com commit e ações; falta só o uso de 1 semana seguida no trabalho
+- ~~Gastos importando o extrato do mês~~ cortado em 2026-12-21 (Corte 1): o repo nunca saiu da base criada em 1/dez
+- [x] Corte 1 (28/dez), feito em 2026-12-21 ([ferias-hub#42](https://github.com/LucasStop/ferias-hub/issues/42)): Gastos sai do plano; Planejador adiado (volta só se sobrar tempo depois da S9, antes da viagem de abril); Lattes e SFTP seguem só na janela de fevereiro, sem trabalho antes; publicar `cm` e `pend` no npm não será feito (a instalação pelo GitHub cumpre o plano)
 
 ## S5 (29/dez a 4/jan)
 - [ ] Cartões com notas reais
 - [ ] ONG: painel de cadastro com isolamento entre ONGs
 
 ## S6 (5 a 11/jan)
-- [ ] Planejador com o roteiro de abril
+- [ ] ~~Planejador com o roteiro de abril~~ adiado no Corte 1 (2026-12-21): só entra de volta se sobrar tempo depois da S9
 - [ ] Teleprompter: latência medida
 
 ## S7 (12 a 18/jan)
@@ -60,6 +60,6 @@ Janela dos redesigns Lattes e SFTP a confirmar (o cronograma do plano é imagem 
 ## Pronto quando (fechamento das trilhas)
 - [ ] Dev: DevDeck usado 1 semana seguida no trabalho real; `cm` e `pend` com README e instaláveis
 - [ ] Estudo: hub instalado no iPhone com widget; cartões de notas reais; coach grava, transcreve e corrige
-- [ ] Pessoal: alertas reais em pelo menos 5 produtos; gastos do mês importados; roteiro e checklist de viagem prontos
+- [ ] Pessoal: alertas reais em pelo menos 5 produtos (gastos cortado e roteiro de viagem adiado no Corte 1, 2026-12-21)
 - [ ] ONG: demonstração publicada com duas ONGs isoladas, cada uma com catálogo, painel de cadastro e doação por Pix
 - [ ] Redesigns: 3 casos com diagnóstico, case study, Figma e protótipo publicado
