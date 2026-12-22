@@ -33,7 +33,7 @@ Fonte única das metas do [plano](plano.md). Cada meta vira uma issue no repo do
 - [x] Corte 1 (28/dez), feito em 2026-12-21 ([ferias-hub#42](https://github.com/LucasStop/ferias-hub/issues/42)): Gastos sai do plano; Planejador adiado (volta só se sobrar tempo depois da S9, antes da viagem de abril); Lattes e SFTP seguem só na janela de fevereiro, sem trabalho antes; publicar `cm` e `pend` no npm não será feito (a instalação pelo GitHub cumpre o plano)
 
 ## S5 (29/dez a 4/jan)
-- [ ] Cartões com notas reais
+- [x] Cartões com notas reais, 2026-12-22: 68 cartões das notas de Data Analytics importados no iPhone
 - [x] ONG: painel de cadastro com isolamento entre ONGs ([ferias-hub#44](https://github.com/LucasStop/ferias-hub/issues/44)), 2026-12-21
 
 ## S6 (5 a 11/jan)
