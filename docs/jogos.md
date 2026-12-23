@@ -2,7 +2,7 @@
 
 O que vem depois do Templo Torto, em que ordem e com quais regras. Plano aprovado em 2026-12-23. Cada jogo tem repositório próprio, e o GDD de cada um confirma ou muda o que está aqui.
 
-Os jogos ficam fora das 5 trilhas do [plano das férias](plano.md) e disputam o mesmo tempo. O corte de 28/12 decide o que cede.
+Os jogos ficam fora das 5 trilhas do [plano das férias](plano.md) e disputam o mesmo tempo. O Corte 1 já foi feito em 2026-12-21, sem contar com eles; o próximo ponto para decidir o que cede é o Corte 2, em 25/01.
 
 ## Os jogos
 
