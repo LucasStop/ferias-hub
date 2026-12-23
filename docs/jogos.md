@@ -1,6 +1,6 @@
 # Jogos: roteiro
 
-O que vem depois do Templo Torto, em que ordem e com quais regras. Plano aprovado em 2026-12-23. Cada jogo tem repositório próprio, e o GDD de cada um confirma ou muda o que está aqui.
+O que vem depois do Templo Torto, em que ordem e com quais regras. Plano aprovado em 2026-12-23 e revisto no mesmo dia: primeiro os documentos e o repositório dos cinco jogos, depois o código. Cada jogo tem repositório próprio, e o GDD de cada um confirma ou muda o que está aqui.
 
 Os jogos ficam fora das 5 trilhas do [plano das férias](plano.md) e disputam o mesmo tempo. O Corte 1 já foi feito em 2026-12-21, sem contar com eles; o próximo ponto para decidir o que cede é o Corte 2, em 25/01.
 
@@ -34,16 +34,18 @@ Tamanho relativo ao Templo Torto (M).
 ## Ordem de execução
 
 1. Publicar o Templo Torto.
-2. Templo Torto: modo história solo. Enquanto isso, documentos do Spa.
-3. Spa, depois o spa livre.
-4. Coice, depois a história solo.
-5. Correio de Balão, depois a história solo.
-6. Plataforma, depois contra o relógio.
-7. Corrida, depois o online.
+2. Documentos e repositório dos cinco jogos, um por vez e com aprovação em cada um: Spa, Coice, Correio de Balão, plataforma, corrida.
+3. Decidir o começo do código. Nenhum jogo novo tem código antes disso.
+4. Templo Torto: modo história solo.
+5. Spa, depois o spa livre.
+6. Coice, depois a história solo.
+7. Correio de Balão, depois a história solo.
+8. Plataforma, depois contra o relógio.
+9. Corrida, depois o online.
 
 ## Regras para todos
 
-1. Um jogo em programação por vez. Documentos do seguinte podem andar enquanto o anterior espera publicação; código, não.
+1. Documentos e repositório dos cinco jogos vêm antes do código de qualquer um. Depois, um jogo em programação por vez, e o GDD é revisto quando chega a vez do jogo.
 2. Lança com um modo (a corrida, com dois percursos). Depois de cada lançamento sai uma atualização com um modo novo antes de programar o próximo jogo.
 3. Regras em `core/`, movidas por comandos, mesmo em jogo solo. A rede entra só quando o modo entrar.
 4. Texto da história em dado, em português e inglês, nunca no código.
