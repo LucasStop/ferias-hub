@@ -2,7 +2,7 @@
 
 Central dos projetos das férias (1/dez/2026 a 28/fev/2027): plano, status e links. Cada projeto vive em uma subpasta com repositório próprio (ignorada por este repo).
 
-Plano completo: [docs/plano.md](docs/plano.md). Metas marcadas semana a semana em [docs/metas.md](docs/metas.md). Roteiro dos jogos, fora das trilhas: [docs/jogos.md](docs/jogos.md).
+Plano completo: [docs/plano.md](docs/plano.md). Metas marcadas semana a semana em [docs/metas.md](docs/metas.md).
 
 **Goal:** até 28/fev/2027, cumprir o "Pronto quando" das 5 trilhas do plano, cortando sem culpa em 28/dez e 25/jan o que não andou. Cortes de escopo no fim das semanas 4 (28/dez) e 8 (25/jan).
 
